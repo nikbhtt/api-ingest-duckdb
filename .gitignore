@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+*.duckdb
+*.duckdb.wal
+out/
+.pytest_cache/
