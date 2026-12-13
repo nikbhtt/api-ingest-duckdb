@@ -1,0 +1,15 @@
+{
+  "sources": [
+    {
+      "name": "posts",
+      "url": "https://jsonplaceholder.typicode.com/posts",
+      "primary_key": "id",
+      "pagination": {"type": "page", "page_param": "_page", "size_param": "_limit", "page_size": 25}
+    },
+    {
+      "name": "users",
+      "url": "https://jsonplaceholder.typicode.com/users",
+      "primary_key": "id"
+    }
+  ]
+}
